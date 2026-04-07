@@ -139,4 +139,4 @@ This project was completed as part of an **MSc dissertation** at the **Alliance 
 
 ## 📬 Contact
 
-Feel free to connect on [LinkedIn](#) or raise an issue in this repository for any questions.
+Feel free to connect on [LinkedIn](https://www.linkedin.com/in/bansikamani/) or raise an issue in this repository for any questions.
